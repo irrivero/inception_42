@@ -19,4 +19,5 @@ RUN chmod +x /tmp/mariadb.sh
 
 EXPOSE 3306
 
-CMD ["mysqld"]
+ENTRYPOINT ["/tmp/mariadb.sh"]
+CMD ["mysqld", "--user=mysql"]

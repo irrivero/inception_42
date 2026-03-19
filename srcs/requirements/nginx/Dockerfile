@@ -9,8 +9,6 @@ RUN openssl req -x509 -nodes -days 365 \
 	-out /etc/nginx/ssl/inception.crt \
 	-subj "/C=FR/ST=Paris/L=Paris/O=42/OU=42/CN=irivero-.42.fr"
 
-RUN rm -rf /etc/nginx/http.d/default.conf
-
 COPY conf/nginx.conf /etc/nginx/nginx.conf
 
 RUN chmod -R 755 /var/www/html && chown -R www-data:www-data /var/www/html
