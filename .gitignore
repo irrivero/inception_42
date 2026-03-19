@@ -1,1 +1,14 @@
-*.env
+# Environment variables — never commit real credentials
+.env
+
+# macOS
+.DS_Store
+
+# Editor
+.qodo/
+.vscode/
+.idea/
+
+# Docker volumes data (if stored locally)
+data/
+
